@@ -1,0 +1,22 @@
+{
+  "deployment": {
+    "name": "reorder_api",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "PAGE_KEY_HASH": "replace-with-the-hash-from-npm-run-new-key",
+      "BUSINESS_TIME_ZONE": "Europe/Berlin",
+      "INVENTORY_API_URL": "https://www.zohoapis.eu",
+      "INVENTORY_ORGANIZATION_ID": "replace-me",
+      "INVENTORY_CONNECTION": "replace-me",
+      "STOCK_FIELD": "actual_available_stock",
+      "SALES_FROM": "salesorders",
+      "SALES_DAYS": "30",
+      "COVER_DAYS": "30",
+      "CREATE_ORDERS": "off"
+    }
+  },
+  "execution": {
+    "main": "index.js"
+  }
+}

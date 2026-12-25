@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "source": "functions",
+    "targets": ["reorder_api", "reorder_job"],
+    "ignore": []
+  }
+}

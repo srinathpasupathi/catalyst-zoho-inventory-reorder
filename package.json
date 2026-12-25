@@ -1,0 +1,12 @@
+{
+  "name": "catalyst-zoho-inventory-reorder",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/reorder_api && npm ci --prefix functions/reorder_job",
+    "sync": "node scripts/sync.js",
+    "new-key": "node scripts/new-key.js",
+    "test": "node --test test/*.test.js"
+  }
+}
